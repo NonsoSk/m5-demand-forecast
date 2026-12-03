@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Backtest mean} & \multicolumn{2}{c}{Test window} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Demand class & Items & Weight & Naive & LightGBM & Naive & LightGBM \\
+\midrule
+Smooth & 162 & 49\% & 1.041 & 0.784 & 0.866 & 0.735 \\
+Erratic & 95 & 14\% & 0.934 & 0.681 & 0.816 & 0.668 \\
+Intermittent & 326 & 22\% & 1.121 & 0.852 & 1.068 & 0.791 \\
+Lumpy & 240 & 15\% & 1.062 & 0.822 & 0.974 & 0.750 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,117 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+
+\input{../reports/generated/numbers.tex}
+\input{../reports/meta.tex}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\frenchspacing
+\setlength{\emergencystretch}{3em}
+\pagestyle{plain}
+
+\begin{document}
+
+{\large\bfseries Review memo}
+
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+Document reviewed: & ``FOODS\_3 Demand Forecast, Store CA\_3: Next 28 Days''
+(\texttt{forecast\_under\_review.md}) \\
+Reviewer: & \reportauthor \\
+Date: & \reportdate \\
+\end{tabularx}
+
+\rule{\textwidth}{0.4pt}
+
+\textbf{Verdict.} Do not deploy. The model is a reasonable one, but the document's
+evaluation does not measure the forecast it delivers, its stock rule is not tied to
+any service level, and its headline claims are not supported. I rebuilt the model
+from the description (\texttt{scripts/reproduce\_review.py}); every figure the
+document reports reproduces exactly. I then scored its 28-day forecast against
+what was actually sold from \TestStart{} to \TestEnd. Rework and resubmit.
+
+\textbf{Issues, in order of severity.}
+
+\begin{tabularx}{\textwidth}{@{}rlX@{}}
+\toprule
+ & Severity & Issue \\
+\midrule
+1 & Major & Validation measures a one-day-ahead model; the forecast is 1 to 28 days ahead \\
+2 & Major & No benchmark, so ``90.5\% accurate'' has nothing to be compared with \\
+3 & Major & Stock rule not linked to a service level; ``covers nearly all weeks'' is untested \\
+4 & Moderate & Days before an item was on sale are treated as zero demand \\
+5 & Moderate & Measures chosen after the fact, and none of them item-level \\
+6 & Minor & Claims about deployment and current practice; missing forecast table \\
+\bottomrule
+\end{tabularx}
+
+\textbf{1. The validation does not test the forecast that is delivered.} The model
+uses yesterday's sales (\texttt{lag\_1}) and was validated on a random 20\% of
+item-days. Each test row therefore had the true value of yesterday's sales, and its
+neighbouring days were in the training data. The delivered forecast has neither: from
+the second day on, \texttt{lag\_1} is the model's own previous prediction, and errors
+compound over 28 days. The consequence is visible in the outcome. The document
+reports a bias of \DocBias\% and calls the model ``essentially unbiased''; over the
+28 days it forecast, it predicted \DocForecastUnits{} units against
+\TestDemandUnits{} sold, a bias of \UsedBias\%. Department accuracy, on the
+document's own definition, was \UsedAccuracy\%, not \DocAccuracy\%.
+\emph{Fix:} validate on whole 28-day windows after the training data, as the
+forecast will be used, ideally several of them. Either drop features newer than the
+horizon (lags of at least 28 days) or validate the recursive procedure exactly as it
+runs.
+
+\textbf{2. No benchmark.} An accuracy figure means little without a simple
+alternative to compare it with. Repeating last week's sales for the same weekday
+achieved \NaiveAccuracy\% department accuracy over the same 28 days, better than
+the model's \UsedAccuracy\%. At item level, where the model is actually used, it does
+beat that benchmark: on the M5 measure (WRMSSE) it scored \UsedWrmsse{} against
+\UsedNaiveWrmsse. That is the comparison the document should make, and it is a
+favourable one. \emph{Fix:} report every measure for the model and for at least
+seasonal naive, on the same windows.
+
+\textbf{3. The stock rule is not tied to a service level.} ``Forecast plus 20\%''
+assumes that forecast errors are about 10\% for every item, reading the department
+accuracy figure as if it applied to each item-week. It does not: item-level errors
+are far larger for slow sellers and, in units, for fast sellers. Over the 28 days,
+demand exceeded the recommended stock in \RuleShort\% of item-weeks, and in
+\RuleShortSmooth\% of item-weeks for the smooth, high-volume items that make up half
+of sales, against \RuleShortIntermittent\% for intermittent items. The buffer is in
+the wrong place. \emph{Fix:} set stock at a quantile of weekly demand for a stated
+service level, and test on past windows how often it is exceeded. The companion
+analysis does this (\texttt{reports/methods\_memo.pdf}, section~4).
+
+\textbf{4. Pre-launch days are treated as demand.} \DocPrelaunchShare\% of the
+modelling table (\DocPrelaunchRows{} of \DocRows{} rows) are days before an item had
+a price, when it was not on sale. Their zero sales are not zero demand. They pull
+predictions down for items launched later and inflate the share of zeros the model
+learns from. \emph{Fix:} start each item's history at its first priced week.
+
+\textbf{5. Measures.} MAPE was computed, came out at \DocMape\%, and was set aside
+as unreliable, which it is for sparse data, but the replacements do not measure what
+matters. R\textsuperscript{2} over item-days is dominated by the few fast sellers;
+``department accuracy'' is an error on totals, which item errors largely cancel in.
+Neither says how good the forecast is for the item-level decision it supports.
+\emph{Fix:} choose the measures before seeing results; use a scaled, weighted
+item-level measure such as WRMSSE, with bias reported for items and for the total.
+
+\textbf{6. Presentation.} ``Ready to deploy'' and ``substantially reduce stockouts
+compared with current practice'' are not supported: no current practice is
+described and no stockout outcome was measured. The weekly forecast table refers
+to an attached file instead of giving the numbers. The squared-error objective can
+predict negative sales for count data; the document should say how these are
+handled.
+
+\textbf{What the document gets right.} LightGBM is a sound choice for this problem,
+and price, calendar and SNAP features are the right inputs. Scored properly, the
+model's item-level accuracy (\UsedWrmsse) is close to that of the model chosen in
+the companion analysis (\UsedChosenWrmsse) and well ahead of the benchmark. The
+problems are in how it was validated and used, not in the model, and all of them
+can be fixed with the data already in hand.
+
+\end{document}

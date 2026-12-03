@@ -1,0 +1,14 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{5}{c}{Backtest window starting} & \\
+\cmidrule(lr){2-6}
+Model & d\_1774 & d\_1802 & d\_1830 & d\_1858 & d\_1886 & Mean \\
+\midrule
+Seasonal naive & 1.083 & 1.067 & 1.029 & 1.035 & 1.019 & 1.046 \\
+28-day moving average & 0.877 & 0.867 & 0.855 & 0.833 & 0.886 & 0.864 \\
+Croston (SBA) & 0.885 & 0.831 & 0.862 & 0.838 & 0.854 & 0.854 \\
+TSB & 0.835 & 0.845 & 0.859 & 0.833 & 0.860 & 0.847 \\
+AutoETS & 0.834 & \textbf{0.796} & 0.845 & 0.827 & 0.842 & 0.829 \\
+LightGBM & \textbf{0.747} & 0.823 & \textbf{0.822} & \textbf{0.805} & \textbf{0.749} & \textbf{0.789} \\
+\bottomrule
+\end{tabular}

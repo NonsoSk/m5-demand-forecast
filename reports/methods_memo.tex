@@ -1,0 +1,256 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[font=small,labelfont=bf,skip=6pt]{caption}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+\input{generated/numbers.tex}
+\input{meta.tex}
+
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.1}
+\frenchspacing
+
+\title{Item-level demand forecast and weekly stock levels\\[2pt]
+for department FOODS\_3 at store CA\_3\\[6pt]
+\large Methods memo}
+\author{\reportauthor}
+\date{\reportdate}
+
+\begin{document}
+\maketitle
+
+\section*{Summary}
+
+This memo describes a 28-day daily forecast of unit sales for the \NItems{} items
+in the largest food department of the largest store in the M5 data, and a weekly
+stock level for each item derived from it. The forecast feeds the workbook
+\texttt{forecast\_CA3\_FOODS3.xlsx}, which holds the item-level numbers.
+
+The forecast is a single gradient-boosted model (LightGBM) fitted across all items.
+In a held-out test window, \TestStart{} to \TestEnd, it scored a WRMSSE of
+\TestLgb{} against \TestNaive{} for the seasonal naive benchmark (repeat the same
+weekday of last week), a reduction in scaled error of \TestImprovement\%. It was
+chosen on five earlier 28-day windows under a rule fixed before the data were
+seen, and it was the most accurate model in \FoldsWon{} of the five.
+
+Three findings matter for how the output is used.
+
+\begin{enumerate}
+\item \textbf{It is an item-level forecast, not a department plan.} For the
+department total the model is no better than seasonal naive in the test window
+(\TestWapeLgb\% against \TestWapeNaive\% absolute error) and its bias moved from
+\BtBiasMin\% to \BtBiasMax\% across the backtest windows and was \TestBiasLgb\%
+in the test window. Department-level planning should not be built by adding up
+these item forecasts without a separate check.
+
+\item \textbf{The stock quantiles run slightly thin.} A stock level set at the
+95\% quantile of weekly demand was short in \BtShortNinetyFive\% of item-weeks in
+the backtest and \TestShortNinetyFive\% in the test window, against 5\% intended.
+If 5\% is the real target, the 98\% column of the workbook is the one that
+delivers it (\BtShortNinetyEight\% and \TestShortNinetyEight\%).
+
+\item \textbf{Covering each week on its own is expensive.} At the 95\% level the
+recommended stock in the test window was \TestStockRatioNinetyFive{} times the
+demand it had to cover, because most items sell a few units a day and their upper
+quantiles sit far above their means. Stock carried from one week to the next
+reduces this in practice; the data needed to model that are not in M5.
+\end{enumerate}
+
+\section{Question and data}
+
+A department manager sets stock for each item ahead of each week. The forecast is
+useful only if it says how much stock covers demand most of the time, so the
+deliverable is a set of demand quantiles, not just a most-likely figure.
+
+The data are daily unit sales from 29 January 2011 to 22 May 2016, with a calendar
+of events and SNAP (food assistance) days and weekly prices. Store CA\_3 sold
+\StoreUnits{} units in the training period, more than any other store, and FOODS\_3
+is the largest department. \NItemsLate{} of the \NItems{} items were introduced
+after the start of the data; history before an item's first recorded price is
+treated as ``not on sale'' rather than as zero demand. On days when items were on
+sale, \ZeroShare\% of item-days had no sales. By the Syntetos--Boylan scheme,
+\NIntermittent{} items are intermittent, \NLumpy{} lumpy, \NSmooth{} smooth and
+\NErratic{} erratic. \NLongZeroItems{} items have at least one run of 28 or more
+days without a sale between two days with sales, which may be stockouts or
+delistings; the data cannot separate these from lack of demand, so the forecasts
+are of sales, which understate demand whenever a shelf was empty. Details are in
+\texttt{data/README.md}.
+
+\section{Approach}
+
+The forecasting plan (\texttt{docs/forecasting\_plan.md}) was written and
+committed before the data were downloaded. It fixed the scope, the candidate
+models, the measures and the selection rule. Departures from it are listed in
+\texttt{DECISIONS.md}.
+
+\textbf{Candidates.} Seasonal naive; a 28-day moving average; two methods for
+intermittent demand, Croston with the Syntetos--Boylan correction and TSB;
+AutoETS with a weekly season, fitted per item; and one LightGBM model fitted
+across all items with a Tweedie loss, which suits non-negative counts with many
+zeros. LightGBM uses only sales at least 28 days old, so it forecasts the whole
+horizon at once and never feeds its own forecasts back in. Its other inputs are
+calendar and event variables, the California SNAP flag, and price relative to the
+item's own history.
+
+\textbf{Backtest.} Five consecutive 28-day windows, the last ending on
+24 April 2016. For each window every model was refitted on data up to the day
+before it. LightGBM and TSB settings were tuned on the first two windows only and
+then frozen. The tuning surface was flat: across the LightGBM settings tried,
+the mean score varied only from \GridMin{} to \GridMax.
+
+\textbf{Measure.} The primary measure is WRMSSE at item level, the M5 accuracy
+measure. Each item's root mean squared error is divided by the typical size of its
+own day-to-day changes, so items of different volume are comparable, and items are
+weighted by their dollar sales in the four weeks before the forecast. A score below
+1 beats a one-day naive forecast on average. MAPE is not used: it is undefined on
+the many zero-sale days.
+
+\textbf{Selection rule.} Lowest mean WRMSSE across the five windows, provided the
+model beats seasonal naive in at least four of them; scores within 1\% go to the
+simpler model.
+
+\section{Results}
+
+\begin{table}[tbp]
+\centering
+\caption{WRMSSE by backtest window. Best model in each window in bold.}
+\label{tab:folds}
+\small
+\input{generated/table_folds.tex}
+\end{table}
+
+LightGBM had the lowest mean, \MeanLgb, against \MeanEts{} for AutoETS, the next
+best, and \MeanNaive{} for seasonal naive (Table~\ref{tab:folds},
+Figure~\ref{fig:folds}). All five candidates beat seasonal naive in every window.
+Because LightGBM was tuned on the first two windows, its mean on the other three
+is the fairer comparison: \LaterLgb, against \LaterEts{} for AutoETS. AutoETS was
+better in the second window, so the margin is real but not uniform.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{fig_folds.pdf}
+\caption{WRMSSE by backtest window. The shaded windows were used to tune LightGBM
+and TSB.}
+\label{fig:folds}
+\end{figure}
+
+The gain is spread across demand classes (Table~\ref{tab:classes}). It is not
+confined to the smooth, high-volume items that carry half the weight: the margin
+over the benchmark is similar for intermittent and lumpy items, where most of the
+zero-sale days are.
+
+\begin{table}[tbp]
+\centering
+\caption{WRMSSE by demand class. Weight is the class's share of dollar sales.}
+\label{tab:classes}
+\small
+\input{generated/table_classes.tex}
+\end{table}
+
+\textbf{Test window.} With the choice written down, LightGBM and the benchmark
+were refitted on all data to 24 April 2016 and scored once on the following 28
+days. WRMSSE was \TestLgb{} against \TestNaive, and mean absolute error per item
+per day \TestMaeLgb{} units against \TestMaeNaive. For the department total the
+picture is different. Over the backtest LightGBM's daily total was closer
+(\BtWapeLgb\% absolute error against \BtWapeNaive\%), but in the test window it was
+not (\TestWapeLgb\% against \TestWapeNaive\%), because it over-forecast by
+\TestBiasLgb\% (Figure~\ref{fig:total}). The direction of this bias has not been
+stable, which is the reason for the first caveat in the summary.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{fig_total.pdf}
+\caption{Daily department total in the test window.}
+\label{fig:total}
+\end{figure}
+
+\section{Stock levels}
+
+A stock level that covers a week's demand with a given probability is a quantile
+of weekly demand. Quantiles of daily demand cannot simply be added to get it, so
+weekly quantiles were computed directly by two methods, both applied to the
+LightGBM forecast: quantiles of past forecast errors, scaled by each item's demand
+level and pooled within volume bands; and a negative binomial distribution with
+the forecast as its mean and a spread estimated from the item's last 16 weeks. The
+plan required the method chosen to cover the 80\% and 95\% quantiles to within 3
+percentage points of nominal. On weekly demand only the negative binomial did
+(Table~\ref{tab:intervals}, Figure~\ref{fig:calibration}); it also had the lower
+quantile loss, so it is used. For the error-based method, the errors applied to
+each backtest window came from the other four windows only.
+
+\begin{table}[tbp]
+\centering
+\caption{Quantile methods on the backtest, for the LightGBM forecast.}
+\label{tab:intervals}
+\small
+\input{generated/table_intervals.tex}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{fig_calibration.pdf}
+\caption{Share of outcomes at or below each quantile. Points on the diagonal are
+perfectly calibrated. For daily counts of a few units the share at or below the
+median exceeds 50\% by construction, because the median itself carries much of the
+probability.}
+\label{fig:calibration}
+\end{figure}
+
+The negative binomial is well calibrated at 80\% (\WkCovEighty\%) but thin in the
+upper tail: \WkCovNinetyFive\% at 95\% and \WkCovNinetyEight\% at 98\%. Its spread
+describes how much demand varies around a known mean; it does not include the
+uncertainty in the forecast mean itself, which matters most in the tail. In the
+test window the 95\% weekly quantile covered \TestWkCovNinetyFive\% of item-weeks.
+
+Table~\ref{tab:stocking} scores the stock levels directly. At the 95\% level,
+\TestFillNinetyFive\% of units demanded in the test window would have been
+available, and the item-weeks that ran short were \TestShortNinetyFive\% of the
+total. The cost is the stock needed, shown as a ratio to demand. It rises steeply
+with the service level because most items sell a few units a day and their weekly
+demand is skewed.
+
+\begin{table}[tbp]
+\centering
+\caption{Weekly stock at three service levels. Weeks short: share of item-weeks
+in which demand exceeded stock. Units short: share of units demanded that were
+not covered.}
+\label{tab:stocking}
+\small
+\input{generated/table_stocking.tex}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{fig_examples.pdf}
+\caption{The highest-volume item in three demand classes over the last 28 days of
+training (grey) and the test window: actual sales (black), forecast (blue) and the
+daily 95\% quantile (shaded).}
+\label{fig:examples}
+\end{figure}
+
+\section{Use and limits}
+
+The workbook gives, for each item, the daily forecast and quantiles for
+\FinalStart{} to \FinalEnd{}, from a model refitted on all the data, and weekly stock
+levels at 90\%, 95\% and 98\%, with the service level as an input. In total it
+forecasts \FinalUnits{} units over the four weeks, and the 95\% stock levels sum
+to \FinalStockNinetyFive.
+
+The stock levels are demand-side targets for a single week. They ignore stock
+carried over, lead times, pack sizes and shelf capacity, and the right service
+level depends on margins and spoilage costs that the data do not contain; these
+would have to come from the business. Prices are weekly, so day-level promotions
+are not visible. Sales on days when an item was out of stock are recorded as zero,
+which biases every model, and the stock levels, downward for items that stock out
+often. The forecasts should be monitored against actuals each week, with the
+quantile coverage in particular checked before the stock levels are relied on.
+
+\end{document}
