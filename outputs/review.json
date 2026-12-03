@@ -1,0 +1,55 @@
+{
+  "document": {
+    "r2": 0.8224601548846415,
+    "mape_nonzero": 0.5977831301529452,
+    "share_zero_rows": 0.4888818044153981,
+    "department_wape": 0.09539435112344892,
+    "department_accuracy": 0.904605648876551,
+    "bias": -0.0017753391321699507,
+    "n_rows": 1568638,
+    "n_test_rows": 313675,
+    "prelaunch_rows_included": 316344
+  },
+  "as_used": {
+    "wrmsse_reviewed": 0.7530035907813173,
+    "wrmsse_seasonal_naive": 0.9227930392584424,
+    "wrmsse_chosen": 0.7419875180968288,
+    "bias_reviewed": 0.13204978127660835,
+    "total_reviewed": {
+      "mae": 381.53740557901165,
+      "wape": 0.13808274013742713,
+      "bias": 0.1320497812766084
+    },
+    "document_measures": {
+      "r2": 0.7939460330231607,
+      "mape_nonzero": 0.6331544831937075,
+      "share_zero_rows": 0.33661690678701617,
+      "department_wape": 0.13808274013742705,
+      "department_accuracy": 0.861917259862573,
+      "bias": 0.13204978127660832
+    },
+    "chosen_measures": {
+      "r2": 0.7862210906980053,
+      "mape_nonzero": 0.5938480741763067,
+      "share_zero_rows": 0.33661690678701617,
+      "department_wape": 0.06200959994764401,
+      "department_accuracy": 0.937990400052356,
+      "bias": 0.04680946929885173
+    },
+    "chosen": "lightgbm",
+    "forecast_units": 87583.29542802736,
+    "actual_units": 77367.0
+  },
+  "stocking_rule": {
+    "stockout_share": 0.13942891859052248,
+    "units_short": 4972.0,
+    "surplus_units": 34330.0,
+    "stock_units": 106725.0,
+    "by_class_stockout": {
+      "smooth": 0.2515432098765432,
+      "erratic": 0.2131578947368421,
+      "intermittent": 0.062116564417177916,
+      "lumpy": 0.13958333333333334
+    }
+  }
+}
