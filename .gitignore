@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# Raw and processed data are rebuilt by scripts/download_data.py and the slice stage
+data/raw/
+data/processed/
+
+# Large intermediate arrays; the JSON results beside them are committed
+outputs/*.npz
+outputs/run_log.txt
+
+# LaTeX intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+.DS_Store
