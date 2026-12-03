@@ -1,0 +1,1326 @@
+{
+  "folds": [
+    {
+      "origin": 1773,
+      "model": "seasonal_naive",
+      "wrmsse": 1.0826156306652943,
+      "mae": 2.2700052074292656,
+      "bias": 0.0420810051456893,
+      "total": {
+        "mae": 267.7142857142857,
+        "wape": 0.11831928528585409,
+        "bias": 0.0420810051456893
+      }
+    },
+    {
+      "origin": 1773,
+      "model": "moving_average",
+      "wrmsse": 0.8772812228979574,
+      "mae": 1.9778312235670363,
+      "bias": 0.051393751196007455,
+      "total": {
+        "mae": 309.69387462522303,
+        "wape": 0.13687262823983087,
+        "bias": 0.051393751196007455
+      }
+    },
+    {
+      "origin": 1773,
+      "model": "croston_sba",
+      "wrmsse": 0.8849934365857348,
+      "mae": 2.136775010500625,
+      "bias": 0.08981088882442541,
+      "total": {
+        "mae": 343.3654956721834,
+        "wape": 0.1517541730407099,
+        "bias": 0.08981088882442541
+      }
+    },
+    {
+      "origin": 1773,
+      "model": "tsb",
+      "wrmsse": 0.8353505564162492,
+      "mae": 1.8789916310558366,
+      "bias": 0.047803604939394555,
+      "total": {
+        "mae": 307.37295497275926,
+        "wape": 0.13584687216651292,
+        "bias": 0.047803604939394666
+      }
+    },
+    {
+      "origin": 1773,
+      "model": "auto_ets",
+      "wrmsse": 0.8343660396671523,
+      "mae": 1.8438973760430752,
+      "bias": 0.02670232586707561,
+      "total": {
+        "mae": 263.46707976936307,
+        "wape": 0.11644218571111793,
+        "bias": 0.026702325867075723
+      }
+    },
+    {
+      "origin": 1773,
+      "model": "lightgbm",
+      "wrmsse": 0.7474174114747536,
+      "mae": 1.6809716148329712,
+      "bias": -0.07118588717997544,
+      "total": {
+        "mae": 240.2721807865466,
+        "wape": 0.10619094393445253,
+        "bias": -0.07118588717997544
+      }
+    },
+    {
+      "origin": 1801,
+      "model": "seasonal_naive",
+      "wrmsse": 1.0665315247380132,
+      "mae": 2.4349505294219753,
+      "bias": -0.12020247907067298,
+      "total": {
+        "mae": 425.17857142857144,
+        "wape": 0.1545200856642222,
+        "bias": -0.12020247907067298
+      }
+    },
+    {
+      "origin": 1801,
+      "model": "moving_average",
+      "wrmsse": 0.8673275993308758,
+      "mae": 2.1019571260664716,
+      "bias": -0.1777013436053619,
+      "total": {
+        "mae": 502.3877556092505,
+        "wape": 0.1825797541314688,
+        "bias": -0.1777013436053619
+      }
+    },
+    {
+      "origin": 1801,
+      "model": "croston_sba",
+      "wrmsse": 0.83143231121193,
+      "mae": 2.1923190391199094,
+      "bias": -0.1719015778029744,
+      "total": {
+        "mae": 489.84879510237704,
+        "wape": 0.17802279528673576,
+        "bias": -0.1719015778029744
+      }
+    },
+    {
+      "origin": 1801,
+      "model": "tsb",
+      "wrmsse": 0.84546094520079,
+      "mae": 2.034904432719179,
+      "bias": -0.11001157773043915,
+      "total": {
+        "mae": 414.4860357620537,
+        "wape": 0.1506341618708223,
+        "bias": -0.11001157773043901
+      }
+    },
+    {
+      "origin": 1801,
+      "model": "auto_ets",
+      "wrmsse": 0.7961886868698969,
+      "mae": 1.9782478906167593,
+      "bias": -0.15523114473804153,
+      "total": {
+        "mae": 427.13512665508625,
+        "wape": 0.1552311447380416,
+        "bias": -0.1552311447380416
+      }
+    },
+    {
+      "origin": 1801,
+      "model": "lightgbm",
+      "wrmsse": 0.8232969403196196,
+      "mae": 1.8902258935229435,
+      "bias": -0.08936841264105565,
+      "total": {
+        "mae": 289.010135517542,
+        "wape": 0.10503321168786003,
+        "bias": -0.08936841264105565
+      }
+    },
+    {
+      "origin": 1829,
+      "model": "seasonal_naive",
+      "wrmsse": 1.0285946743370284,
+      "mae": 2.32103801423364,
+      "bias": -0.09818094205517408,
+      "total": {
+        "mae": 320.92857142857144,
+        "wape": 0.1082520178291772,
+        "bias": -0.09818094205517408
+      }
+    },
+    {
+      "origin": 1829,
+      "model": "moving_average",
+      "wrmsse": 0.8546416703796773,
+      "mae": 1.9535670908990161,
+      "bias": -0.07185881153375553,
+      "total": {
+        "mae": 342.9413261128856,
+        "wape": 0.1156771127714829,
+        "bias": -0.07185881153375553
+      }
+    },
+    {
+      "origin": 1829,
+      "model": "croston_sba",
+      "wrmsse": 0.8615293883297297,
+      "mae": 2.0467194862355944,
+      "bias": -0.10500576506751286,
+      "total": {
+        "mae": 378.78360038144245,
+        "wape": 0.12776702578822297,
+        "bias": -0.10500576506751286
+      }
+    },
+    {
+      "origin": 1829,
+      "model": "tsb",
+      "wrmsse": 0.8588188753695218,
+      "mae": 1.9675928379691885,
+      "bias": -0.05298109615630967,
+      "total": {
+        "mae": 334.4590836528961,
+        "wape": 0.11281597810241044,
+        "bias": -0.052981096156309734
+      }
+    },
+    {
+      "origin": 1829,
+      "model": "auto_ets",
+      "wrmsse": 0.8451748931079773,
+      "mae": 1.9219351240155444,
+      "bias": -0.08913183363464339,
+      "total": {
+        "mae": 278.4020484065763,
+        "wape": 0.09390744916737906,
+        "bias": -0.08913183363464347
+      }
+    },
+    {
+      "origin": 1829,
+      "model": "lightgbm",
+      "wrmsse": 0.8218516734698327,
+      "mae": 1.8904349737596366,
+      "bias": -0.09821812613141004,
+      "total": {
+        "mae": 310.0192507080342,
+        "wape": 0.10457220840651676,
+        "bias": -0.09821812613141004
+      }
+    },
+    {
+      "origin": 1857,
+      "model": "seasonal_naive",
+      "wrmsse": 1.0345622284619063,
+      "mae": 2.5156222877972576,
+      "bias": -0.020114193655381554,
+      "total": {
+        "mae": 180.07142857142858,
+        "wape": 0.059726598592717194,
+        "bias": -0.020114193655381554
+      }
+    },
+    {
+      "origin": 1857,
+      "model": "moving_average",
+      "wrmsse": 0.8327541619886684,
+      "mae": 2.059122920701385,
+      "bias": -0.016536755917890427,
+      "total": {
+        "mae": 395.5,
+        "wape": 0.13118055391030348,
+        "bias": -0.016536755917890427
+      }
+    },
+    {
+      "origin": 1857,
+      "model": "croston_sba",
+      "wrmsse": 0.8377486024603349,
+      "mae": 2.130352325493693,
+      "bias": -0.03992645131252098,
+      "total": {
+        "mae": 396.9604876706643,
+        "wape": 0.1316649725743159,
+        "bias": -0.03992645131252098
+      }
+    },
+    {
+      "origin": 1857,
+      "model": "tsb",
+      "wrmsse": 0.8327177327330523,
+      "mae": 2.1115033171888613,
+      "bias": 0.0015437938232472025,
+      "total": {
+        "mae": 400.19635704314453,
+        "wape": 0.13273825484147986,
+        "bias": 0.0015437938232472127
+      }
+    },
+    {
+      "origin": 1857,
+      "model": "auto_ets",
+      "wrmsse": 0.826967945523476,
+      "mae": 2.089679834163966,
+      "bias": -0.028729642318220557,
+      "total": {
+        "mae": 166.11100427895053,
+        "wape": 0.05509616574439829,
+        "bias": -0.028729642318220585
+      }
+    },
+    {
+      "origin": 1857,
+      "model": "lightgbm",
+      "wrmsse": 0.8052916979106663,
+      "mae": 1.9713824682669419,
+      "bias": -0.020958403410292623,
+      "total": {
+        "mae": 216.37144250324027,
+        "wape": 0.07176668945119201,
+        "bias": -0.020958403410292644
+      }
+    },
+    {
+      "origin": 1885,
+      "model": "seasonal_naive",
+      "wrmsse": 1.0194092068870426,
+      "mae": 2.440329567152167,
+      "bias": 0.06056879804774005,
+      "total": {
+        "mae": 252.18993506493493,
+        "wape": 0.0868305175881138,
+        "bias": 0.06056879804773996
+      }
+    },
+    {
+      "origin": 1885,
+      "model": "moving_average",
+      "wrmsse": 0.8864166176967638,
+      "mae": 2.099859784390449,
+      "bias": 0.03805363926650261,
+      "total": {
+        "mae": 399.44016434765086,
+        "wape": 0.1375296607569104,
+        "bias": 0.038053639266502536
+      }
+    },
+    {
+      "origin": 1885,
+      "model": "croston_sba",
+      "wrmsse": 0.8541092942921508,
+      "mae": 2.1318102464322286,
+      "bias": 0.01940778409548148,
+      "total": {
+        "mae": 383.98443285201654,
+        "wape": 0.13220815906762493,
+        "bias": 0.0194077840954814
+      }
+    },
+    {
+      "origin": 1885,
+      "model": "tsb",
+      "wrmsse": 0.8601603606023531,
+      "mae": 2.074017999314215,
+      "bias": 0.0677370594004509,
+      "total": {
+        "mae": 434.9476665554522,
+        "wape": 0.14975510819267196,
+        "bias": 0.06773705940045102
+      }
+    },
+    {
+      "origin": 1885,
+      "model": "auto_ets",
+      "wrmsse": 0.8415316651971622,
+      "mae": 2.102966520248276,
+      "bias": 0.08481012585701846,
+      "total": {
+        "mae": 275.33191255043175,
+        "wape": 0.09479844018804139,
+        "bias": 0.08481012585701837
+      }
+    },
+    {
+      "origin": 1885,
+      "model": "lightgbm",
+      "wrmsse": 0.7492389060138829,
+      "mae": 1.8886576635241616,
+      "bias": 0.021244173231407447,
+      "total": {
+        "mae": 123.49015610954707,
+        "wape": 0.04251840649099662,
+        "bias": 0.021244173231407464
+      }
+    }
+  ],
+  "by_class": [
+    {
+      "origin": 1773,
+      "model": "seasonal_naive",
+      "class": "smooth",
+      "wrmsse": 1.0597561657545949,
+      "weight": 0.4964175465470493,
+      "n_items": 162
+    },
+    {
+      "origin": 1773,
+      "model": "seasonal_naive",
+      "class": "erratic",
+      "wrmsse": 0.9874928458799628,
+      "weight": 0.14508865280782718,
+      "n_items": 95
+    },
+    {
+      "origin": 1773,
+      "model": "seasonal_naive",
+      "class": "intermittent",
+      "wrmsse": 1.1983850715356457,
+      "weight": 0.21156833561397162,
+      "n_items": 326
+    },
+    {
+      "origin": 1773,
+      "model": "seasonal_naive",
+      "class": "lumpy",
+      "wrmsse": 1.087079991299722,
+      "weight": 0.14692546503115173,
+      "n_items": 240
+    },
+    {
+      "origin": 1773,
+      "model": "moving_average",
+      "class": "smooth",
+      "wrmsse": 0.91715325934646,
+      "weight": 0.4964175465470493,
+      "n_items": 162
+    },
+    {
+      "origin": 1773,
+      "model": "moving_average",
+      "class": "erratic",
+      "wrmsse": 0.7756350461992748,
+      "weight": 0.14508865280782718,
+      "n_items": 95
+    },
+    {
+      "origin": 1773,
+      "model": "moving_average",
+      "class": "intermittent",
+      "wrmsse": 0.9011838218497987,
+      "weight": 0.21156833561397162,
+      "n_items": 326
+    },
+    {
+      "origin": 1773,
+      "model": "moving_average",
+      "class": "lumpy",
+      "wrmsse": 0.8085218370129481,
+      "weight": 0.14692546503115173,
+      "n_items": 240
+    },
+    {
+      "origin": 1773,
+      "model": "croston_sba",
+      "class": "smooth",
+      "wrmsse": 0.921657849443845,
+      "weight": 0.4964175465470493,
+      "n_items": 162
+    },
+    {
+      "origin": 1773,
+      "model": "croston_sba",
+      "class": "erratic",
+      "wrmsse": 0.7748356833811676,
+      "weight": 0.14508865280782718,
+      "n_items": 95
+    },
+    {
+      "origin": 1773,
+      "model": "croston_sba",
+      "class": "intermittent",
+      "wrmsse": 0.9282966176687953,
+      "weight": 0.21156833561397162,
+      "n_items": 326
+    },
+    {
+      "origin": 1773,
+      "model": "croston_sba",
+      "class": "lumpy",
+      "wrmsse": 0.8075405606397976,
+      "weight": 0.14692546503115173,
+      "n_items": 240
+    },
+    {
+      "origin": 1773,
+      "model": "tsb",
+      "class": "smooth",
+      "wrmsse": 0.8190551662529313,
+      "weight": 0.4964175465470493,
+      "n_items": 162
+    },
+    {
+      "origin": 1773,
+      "model": "tsb",
+      "class": "erratic",
+      "wrmsse": 0.7825069902339872,
+      "weight": 0.14508865280782718,
+      "n_items": 95
+    },
+    {
+      "origin": 1773,
+      "model": "tsb",
+      "class": "intermittent",
+      "wrmsse": 0.9225095697515365,
+      "weight": 0.21156833561397162,
+      "n_items": 326
+    },
+    {
+      "origin": 1773,
+      "model": "tsb",
+      "class": "lumpy",
+      "wrmsse": 0.8170843698658992,
+      "weight": 0.14692546503115173,
+      "n_items": 240
+    },
+    {
+      "origin": 1773,
+      "model": "auto_ets",
+      "class": "smooth",
+      "wrmsse": 0.7616533734608573,
+      "weight": 0.4964175465470493,
+      "n_items": 162
+    },
+    {
+      "origin": 1773,
+      "model": "auto_ets",
+      "class": "erratic",
+      "wrmsse": 0.8837332374036632,
+      "weight": 0.14508865280782718,
+      "n_items": 95
+    },
+    {
+      "origin": 1773,
+      "model": "auto_ets",
+      "class": "intermittent",
+      "wrmsse": 0.9706674482943431,
+      "weight": 0.21156833561397162,
+      "n_items": 326
+    },
+    {
+      "origin": 1773,
+      "model": "auto_ets",
+      "class": "lumpy",
+      "wrmsse": 0.8350205278691839,
+      "weight": 0.14692546503115173,
+      "n_items": 240
+    },
+    {
+      "origin": 1773,
+      "model": "lightgbm",
+      "class": "smooth",
+      "wrmsse": 0.6734804735057696,
+      "weight": 0.4964175465470493,
+      "n_items": 162
+    },
+    {
+      "origin": 1773,
+      "model": "lightgbm",
+      "class": "erratic",
+      "wrmsse": 0.7389278203729611,
+      "weight": 0.14508865280782718,
+      "n_items": 95
+    },
+    {
+      "origin": 1773,
+      "model": "lightgbm",
+      "class": "intermittent",
+      "wrmsse": 0.9085028522637959,
+      "weight": 0.21156833561397162,
+      "n_items": 326
+    },
+    {
+      "origin": 1773,
+      "model": "lightgbm",
+      "class": "lumpy",
+      "wrmsse": 0.7736535583633467,
+      "weight": 0.14692546503115173,
+      "n_items": 240
+    },
+    {
+      "origin": 1801,
+      "model": "seasonal_naive",
+      "class": "smooth",
+      "wrmsse": 1.0558443800114325,
+      "weight": 0.4862847349170746,
+      "n_items": 162
+    },
+    {
+      "origin": 1801,
+      "model": "seasonal_naive",
+      "class": "erratic",
+      "wrmsse": 1.048434481631138,
+      "weight": 0.15368544469885848,
+      "n_items": 95
+    },
+    {
+      "origin": 1801,
+      "model": "seasonal_naive",
+      "class": "intermittent",
+      "wrmsse": 1.124123383297333,
+      "weight": 0.21546186161980851,
+      "n_items": 326
+    },
+    {
+      "origin": 1801,
+      "model": "seasonal_naive",
+      "class": "lumpy",
+      "wrmsse": 1.0358843354216005,
+      "weight": 0.1445679587642586,
+      "n_items": 240
+    },
+    {
+      "origin": 1801,
+      "model": "moving_average",
+      "class": "smooth",
+      "wrmsse": 0.9180982668760993,
+      "weight": 0.4862847349170746,
+      "n_items": 162
+    },
+    {
+      "origin": 1801,
+      "model": "moving_average",
+      "class": "erratic",
+      "wrmsse": 0.742174611679315,
+      "weight": 0.15368544469885848,
+      "n_items": 95
+    },
+    {
+      "origin": 1801,
+      "model": "moving_average",
+      "class": "intermittent",
+      "wrmsse": 0.8658240042542524,
+      "weight": 0.21546186161980851,
+      "n_items": 326
+    },
+    {
+      "origin": 1801,
+      "model": "moving_average",
+      "class": "lumpy",
+      "wrmsse": 0.8318367430187508,
+      "weight": 0.1445679587642586,
+      "n_items": 240
+    },
+    {
+      "origin": 1801,
+      "model": "croston_sba",
+      "class": "smooth",
+      "wrmsse": 0.8722069491855466,
+      "weight": 0.4862847349170746,
+      "n_items": 162
+    },
+    {
+      "origin": 1801,
+      "model": "croston_sba",
+      "class": "erratic",
+      "wrmsse": 0.7075116589293641,
+      "weight": 0.15368544469885848,
+      "n_items": 95
+    },
+    {
+      "origin": 1801,
+      "model": "croston_sba",
+      "class": "intermittent",
+      "wrmsse": 0.8627349668063,
+      "weight": 0.21546186161980851,
+      "n_items": 326
+    },
+    {
+      "origin": 1801,
+      "model": "croston_sba",
+      "class": "lumpy",
+      "wrmsse": 0.7793612162246706,
+      "weight": 0.1445679587642586,
+      "n_items": 240
+    },
+    {
+      "origin": 1801,
+      "model": "tsb",
+      "class": "smooth",
+      "wrmsse": 0.8815313374036975,
+      "weight": 0.4862847349170746,
+      "n_items": 162
+    },
+    {
+      "origin": 1801,
+      "model": "tsb",
+      "class": "erratic",
+      "wrmsse": 0.7078904562993652,
+      "weight": 0.15368544469885848,
+      "n_items": 95
+    },
+    {
+      "origin": 1801,
+      "model": "tsb",
+      "class": "intermittent",
+      "wrmsse": 0.9045440789108129,
+      "weight": 0.21546186161980851,
+      "n_items": 326
+    },
+    {
+      "origin": 1801,
+      "model": "tsb",
+      "class": "lumpy",
+      "wrmsse": 0.7823206656809736,
+      "weight": 0.1445679587642586,
+      "n_items": 240
+    },
+    {
+      "origin": 1801,
+      "model": "auto_ets",
+      "class": "smooth",
+      "wrmsse": 0.8105050471151998,
+      "weight": 0.4862847349170746,
+      "n_items": 162
+    },
+    {
+      "origin": 1801,
+      "model": "auto_ets",
+      "class": "erratic",
+      "wrmsse": 0.6829929251128309,
+      "weight": 0.15368544469885848,
+      "n_items": 95
+    },
+    {
+      "origin": 1801,
+      "model": "auto_ets",
+      "class": "intermittent",
+      "wrmsse": 0.8715154820673545,
+      "weight": 0.21546186161980851,
+      "n_items": 326
+    },
+    {
+      "origin": 1801,
+      "model": "auto_ets",
+      "class": "lumpy",
+      "wrmsse": 0.7561013948043546,
+      "weight": 0.1445679587642586,
+      "n_items": 240
+    },
+    {
+      "origin": 1801,
+      "model": "lightgbm",
+      "class": "smooth",
+      "wrmsse": 0.8324779678067501,
+      "weight": 0.4862847349170746,
+      "n_items": 162
+    },
+    {
+      "origin": 1801,
+      "model": "lightgbm",
+      "class": "erratic",
+      "wrmsse": 0.6542666663777765,
+      "weight": 0.15368544469885848,
+      "n_items": 95
+    },
+    {
+      "origin": 1801,
+      "model": "lightgbm",
+      "class": "intermittent",
+      "wrmsse": 0.9133733177405089,
+      "weight": 0.21546186161980851,
+      "n_items": 326
+    },
+    {
+      "origin": 1801,
+      "model": "lightgbm",
+      "class": "lumpy",
+      "wrmsse": 0.8378567041247891,
+      "weight": 0.1445679587642586,
+      "n_items": 240
+    },
+    {
+      "origin": 1829,
+      "model": "seasonal_naive",
+      "class": "smooth",
+      "wrmsse": 1.0059844304071932,
+      "weight": 0.49823520363229323,
+      "n_items": 162
+    },
+    {
+      "origin": 1829,
+      "model": "seasonal_naive",
+      "class": "erratic",
+      "wrmsse": 0.8477467677989856,
+      "weight": 0.13857153130577304,
+      "n_items": 95
+    },
+    {
+      "origin": 1829,
+      "model": "seasonal_naive",
+      "class": "intermittent",
+      "wrmsse": 1.1208619310014354,
+      "weight": 0.21025795211814796,
+      "n_items": 326
+    },
+    {
+      "origin": 1829,
+      "model": "seasonal_naive",
+      "class": "lumpy",
+      "wrmsse": 1.1392667360823814,
+      "weight": 0.15293531294378565,
+      "n_items": 240
+    },
+    {
+      "origin": 1829,
+      "model": "moving_average",
+      "class": "smooth",
+      "wrmsse": 0.8510752675650973,
+      "weight": 0.49823520363229323,
+      "n_items": 162
+    },
+    {
+      "origin": 1829,
+      "model": "moving_average",
+      "class": "erratic",
+      "wrmsse": 0.7452057266762799,
+      "weight": 0.13857153130577304,
+      "n_items": 95
+    },
+    {
+      "origin": 1829,
+      "model": "moving_average",
+      "class": "intermittent",
+      "wrmsse": 0.8633618049493355,
+      "weight": 0.21025795211814796,
+      "n_items": 326
+    },
+    {
+      "origin": 1829,
+      "model": "moving_average",
+      "class": "lumpy",
+      "wrmsse": 0.9534294245210085,
+      "weight": 0.15293531294378565,
+      "n_items": 240
+    },
+    {
+      "origin": 1829,
+      "model": "croston_sba",
+      "class": "smooth",
+      "wrmsse": 0.8697667454501273,
+      "weight": 0.49823520363229323,
+      "n_items": 162
+    },
+    {
+      "origin": 1829,
+      "model": "croston_sba",
+      "class": "erratic",
+      "wrmsse": 0.737912251570582,
+      "weight": 0.13857153130577304,
+      "n_items": 95
+    },
+    {
+      "origin": 1829,
+      "model": "croston_sba",
+      "class": "intermittent",
+      "wrmsse": 0.8563242150294372,
+      "weight": 0.21025795211814796,
+      "n_items": 326
+    },
+    {
+      "origin": 1829,
+      "model": "croston_sba",
+      "class": "lumpy",
+      "wrmsse": 0.9538566830586231,
+      "weight": 0.15293531294378565,
+      "n_items": 240
+    },
+    {
+      "origin": 1829,
+      "model": "tsb",
+      "class": "smooth",
+      "wrmsse": 0.8649843232847162,
+      "weight": 0.49823520363229323,
+      "n_items": 162
+    },
+    {
+      "origin": 1829,
+      "model": "tsb",
+      "class": "erratic",
+      "wrmsse": 0.7004153306895615,
+      "weight": 0.13857153130577304,
+      "n_items": 95
+    },
+    {
+      "origin": 1829,
+      "model": "tsb",
+      "class": "intermittent",
+      "wrmsse": 0.8724641543449718,
+      "weight": 0.21025795211814796,
+      "n_items": 326
+    },
+    {
+      "origin": 1829,
+      "model": "tsb",
+      "class": "lumpy",
+      "wrmsse": 0.9634994088018427,
+      "weight": 0.15293531294378565,
+      "n_items": 240
+    },
+    {
+      "origin": 1829,
+      "model": "auto_ets",
+      "class": "smooth",
+      "wrmsse": 0.8372647982265893,
+      "weight": 0.49823520363229323,
+      "n_items": 162
+    },
+    {
+      "origin": 1829,
+      "model": "auto_ets",
+      "class": "erratic",
+      "wrmsse": 0.7120494141044635,
+      "weight": 0.13857153130577304,
+      "n_items": 95
+    },
+    {
+      "origin": 1829,
+      "model": "auto_ets",
+      "class": "intermittent",
+      "wrmsse": 0.8488037478326206,
+      "weight": 0.21025795211814796,
+      "n_items": 326
+    },
+    {
+      "origin": 1829,
+      "model": "auto_ets",
+      "class": "lumpy",
+      "wrmsse": 0.9865777727707119,
+      "weight": 0.15293531294378565,
+      "n_items": 240
+    },
+    {
+      "origin": 1829,
+      "model": "lightgbm",
+      "class": "smooth",
+      "wrmsse": 0.8127187311516654,
+      "weight": 0.49823520363229323,
+      "n_items": 162
+    },
+    {
+      "origin": 1829,
+      "model": "lightgbm",
+      "class": "erratic",
+      "wrmsse": 0.702660279836556,
+      "weight": 0.13857153130577304,
+      "n_items": 95
+    },
+    {
+      "origin": 1829,
+      "model": "lightgbm",
+      "class": "intermittent",
+      "wrmsse": 0.8407651686842124,
+      "weight": 0.21025795211814796,
+      "n_items": 326
+    },
+    {
+      "origin": 1829,
+      "model": "lightgbm",
+      "class": "lumpy",
+      "wrmsse": 0.9335994066110745,
+      "weight": 0.15293531294378565,
+      "n_items": 240
+    },
+    {
+      "origin": 1857,
+      "model": "seasonal_naive",
+      "class": "smooth",
+      "wrmsse": 1.0368951694008357,
+      "weight": 0.4736247188405397,
+      "n_items": 162
+    },
+    {
+      "origin": 1857,
+      "model": "seasonal_naive",
+      "class": "erratic",
+      "wrmsse": 0.8977510013205842,
+      "weight": 0.14285818590878804,
+      "n_items": 95
+    },
+    {
+      "origin": 1857,
+      "model": "seasonal_naive",
+      "class": "intermittent",
+      "wrmsse": 1.0612882179339056,
+      "weight": 0.2197372128441698,
+      "n_items": 326
+    },
+    {
+      "origin": 1857,
+      "model": "seasonal_naive",
+      "class": "lumpy",
+      "wrmsse": 1.1112930857769778,
+      "weight": 0.1637798824065024,
+      "n_items": 240
+    },
+    {
+      "origin": 1857,
+      "model": "moving_average",
+      "class": "smooth",
+      "wrmsse": 0.887119258264985,
+      "weight": 0.4736247188405397,
+      "n_items": 162
+    },
+    {
+      "origin": 1857,
+      "model": "moving_average",
+      "class": "erratic",
+      "wrmsse": 0.7050612586455335,
+      "weight": 0.14285818590878804,
+      "n_items": 95
+    },
+    {
+      "origin": 1857,
+      "model": "moving_average",
+      "class": "intermittent",
+      "wrmsse": 0.8033065474773079,
+      "weight": 0.2197372128441698,
+      "n_items": 326
+    },
+    {
+      "origin": 1857,
+      "model": "moving_average",
+      "class": "lumpy",
+      "wrmsse": 0.8264289640417326,
+      "weight": 0.1637798824065024,
+      "n_items": 240
+    },
+    {
+      "origin": 1857,
+      "model": "croston_sba",
+      "class": "smooth",
+      "wrmsse": 0.893232274846762,
+      "weight": 0.4736247188405397,
+      "n_items": 162
+    },
+    {
+      "origin": 1857,
+      "model": "croston_sba",
+      "class": "erratic",
+      "wrmsse": 0.6889827532121703,
+      "weight": 0.14285818590878804,
+      "n_items": 95
+    },
+    {
+      "origin": 1857,
+      "model": "croston_sba",
+      "class": "intermittent",
+      "wrmsse": 0.8266397818260489,
+      "weight": 0.2197372128441698,
+      "n_items": 326
+    },
+    {
+      "origin": 1857,
+      "model": "croston_sba",
+      "class": "lumpy",
+      "wrmsse": 0.8219652347881725,
+      "weight": 0.1637798824065024,
+      "n_items": 240
+    },
+    {
+      "origin": 1857,
+      "model": "tsb",
+      "class": "smooth",
+      "wrmsse": 0.8718316198150826,
+      "weight": 0.4736247188405397,
+      "n_items": 162
+    },
+    {
+      "origin": 1857,
+      "model": "tsb",
+      "class": "erratic",
+      "wrmsse": 0.7097816515113278,
+      "weight": 0.14285818590878804,
+      "n_items": 95
+    },
+    {
+      "origin": 1857,
+      "model": "tsb",
+      "class": "intermittent",
+      "wrmsse": 0.8237313332020033,
+      "weight": 0.2197372128441698,
+      "n_items": 326
+    },
+    {
+      "origin": 1857,
+      "model": "tsb",
+      "class": "lumpy",
+      "wrmsse": 0.838895342251841,
+      "weight": 0.1637798824065024,
+      "n_items": 240
+    },
+    {
+      "origin": 1857,
+      "model": "auto_ets",
+      "class": "smooth",
+      "wrmsse": 0.8662656048958934,
+      "weight": 0.4736247188405397,
+      "n_items": 162
+    },
+    {
+      "origin": 1857,
+      "model": "auto_ets",
+      "class": "erratic",
+      "wrmsse": 0.7270859008844885,
+      "weight": 0.14285818590878804,
+      "n_items": 95
+    },
+    {
+      "origin": 1857,
+      "model": "auto_ets",
+      "class": "intermittent",
+      "wrmsse": 0.8018310607975305,
+      "weight": 0.2197372128441698,
+      "n_items": 326
+    },
+    {
+      "origin": 1857,
+      "model": "auto_ets",
+      "class": "lumpy",
+      "wrmsse": 0.8341735546774076,
+      "weight": 0.1637798824065024,
+      "n_items": 240
+    },
+    {
+      "origin": 1857,
+      "model": "lightgbm",
+      "class": "smooth",
+      "wrmsse": 0.8448200165773989,
+      "weight": 0.4736247188405397,
+      "n_items": 162
+    },
+    {
+      "origin": 1857,
+      "model": "lightgbm",
+      "class": "erratic",
+      "wrmsse": 0.7011433747656616,
+      "weight": 0.14285818590878804,
+      "n_items": 95
+    },
+    {
+      "origin": 1857,
+      "model": "lightgbm",
+      "class": "intermittent",
+      "wrmsse": 0.7924064436239904,
+      "weight": 0.2197372128441698,
+      "n_items": 326
+    },
+    {
+      "origin": 1857,
+      "model": "lightgbm",
+      "class": "lumpy",
+      "wrmsse": 0.7991140256213483,
+      "weight": 0.1637798824065024,
+      "n_items": 240
+    },
+    {
+      "origin": 1885,
+      "model": "seasonal_naive",
+      "class": "smooth",
+      "wrmsse": 1.046310955444556,
+      "weight": 0.4775688154611123,
+      "n_items": 162
+    },
+    {
+      "origin": 1885,
+      "model": "seasonal_naive",
+      "class": "erratic",
+      "wrmsse": 0.8881063312795858,
+      "weight": 0.13285298431950113,
+      "n_items": 95
+    },
+    {
+      "origin": 1885,
+      "model": "seasonal_naive",
+      "class": "intermittent",
+      "wrmsse": 1.102010901471945,
+      "weight": 0.2228031920838852,
+      "n_items": 326
+    },
+    {
+      "origin": 1885,
+      "model": "seasonal_naive",
+      "class": "lumpy",
+      "wrmsse": 0.9366187534631247,
+      "weight": 0.16677500813550133,
+      "n_items": 240
+    },
+    {
+      "origin": 1885,
+      "model": "moving_average",
+      "class": "smooth",
+      "wrmsse": 0.8901829945413344,
+      "weight": 0.4775688154611123,
+      "n_items": 162
+    },
+    {
+      "origin": 1885,
+      "model": "moving_average",
+      "class": "erratic",
+      "wrmsse": 0.7139976105477013,
+      "weight": 0.13285298431950113,
+      "n_items": 95
+    },
+    {
+      "origin": 1885,
+      "model": "moving_average",
+      "class": "intermittent",
+      "wrmsse": 0.8417287102325982,
+      "weight": 0.2228031920838852,
+      "n_items": 326
+    },
+    {
+      "origin": 1885,
+      "model": "moving_average",
+      "class": "lumpy",
+      "wrmsse": 1.0726812403328059,
+      "weight": 0.16677500813550133,
+      "n_items": 240
+    },
+    {
+      "origin": 1885,
+      "model": "croston_sba",
+      "class": "smooth",
+      "wrmsse": 0.8718324661318909,
+      "weight": 0.4775688154611123,
+      "n_items": 162
+    },
+    {
+      "origin": 1885,
+      "model": "croston_sba",
+      "class": "erratic",
+      "wrmsse": 0.7022673317687309,
+      "weight": 0.13285298431950113,
+      "n_items": 95
+    },
+    {
+      "origin": 1885,
+      "model": "croston_sba",
+      "class": "intermittent",
+      "wrmsse": 0.8417611300773267,
+      "weight": 0.2228031920838852,
+      "n_items": 326
+    },
+    {
+      "origin": 1885,
+      "model": "croston_sba",
+      "class": "lumpy",
+      "wrmsse": 0.9408119378689286,
+      "weight": 0.16677500813550133,
+      "n_items": 240
+    },
+    {
+      "origin": 1885,
+      "model": "tsb",
+      "class": "smooth",
+      "wrmsse": 0.8769647289886797,
+      "weight": 0.4775688154611123,
+      "n_items": 162
+    },
+    {
+      "origin": 1885,
+      "model": "tsb",
+      "class": "erratic",
+      "wrmsse": 0.7167146212545609,
+      "weight": 0.13285298431950113,
+      "n_items": 95
+    },
+    {
+      "origin": 1885,
+      "model": "tsb",
+      "class": "intermittent",
+      "wrmsse": 0.8465850648942985,
+      "weight": 0.2228031920838852,
+      "n_items": 326
+    },
+    {
+      "origin": 1885,
+      "model": "tsb",
+      "class": "lumpy",
+      "wrmsse": 0.9444450003084285,
+      "weight": 0.16677500813550133,
+      "n_items": 240
+    },
+    {
+      "origin": 1885,
+      "model": "auto_ets",
+      "class": "smooth",
+      "wrmsse": 0.8945081673477868,
+      "weight": 0.4775688154611123,
+      "n_items": 162
+    },
+    {
+      "origin": 1885,
+      "model": "auto_ets",
+      "class": "erratic",
+      "wrmsse": 0.7285596302716463,
+      "weight": 0.13285298431950113,
+      "n_items": 95
+    },
+    {
+      "origin": 1885,
+      "model": "auto_ets",
+      "class": "intermittent",
+      "wrmsse": 0.8370229921485886,
+      "weight": 0.2228031920838852,
+      "n_items": 326
+    },
+    {
+      "origin": 1885,
+      "model": "auto_ets",
+      "class": "lumpy",
+      "wrmsse": 0.785847622657557,
+      "weight": 0.16677500813550133,
+      "n_items": 240
+    },
+    {
+      "origin": 1885,
+      "model": "lightgbm",
+      "class": "smooth",
+      "wrmsse": 0.754403782483553,
+      "weight": 0.4775688154611123,
+      "n_items": 162
+    },
+    {
+      "origin": 1885,
+      "model": "lightgbm",
+      "class": "erratic",
+      "wrmsse": 0.6096365867681187,
+      "weight": 0.13285298431950113,
+      "n_items": 95
+    },
+    {
+      "origin": 1885,
+      "model": "lightgbm",
+      "class": "intermittent",
+      "wrmsse": 0.8073565834943366,
+      "weight": 0.2228031920838852,
+      "n_items": 326
+    },
+    {
+      "origin": 1885,
+      "model": "lightgbm",
+      "class": "lumpy",
+      "wrmsse": 0.7680138817609055,
+      "weight": 0.16677500813550133,
+      "n_items": 240
+    }
+  ]
+}

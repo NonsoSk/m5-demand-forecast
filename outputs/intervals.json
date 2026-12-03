@@ -1,0 +1,634 @@
+{
+  "rows": [
+    {
+      "origin": 1773,
+      "period": "daily",
+      "method": "empirical",
+      "scaled_pinball": 0.3352382337641152,
+      "coverage": {
+        "0.5": 0.7577677486547474,
+        "0.8": 0.9170716889428918,
+        "0.9": 0.9586877278250304,
+        "0.95": 0.9776514494011457,
+        "0.98": 0.9890643985419199
+      }
+    },
+    {
+      "origin": 1773,
+      "period": "daily",
+      "method": "negative_binomial",
+      "scaled_pinball": 0.2748234520133378,
+      "coverage": {
+        "0.5": 0.6604322166290575,
+        "0.8": 0.8602239194584274,
+        "0.9": 0.9263582711334838,
+        "0.95": 0.9585575420933866,
+        "0.98": 0.977868425620552
+      }
+    },
+    {
+      "origin": 1773,
+      "period": "weekly",
+      "method": "empirical",
+      "scaled_pinball": 0.37368511779880187,
+      "coverage": {
+        "0.5": 0.6369987849331713,
+        "0.8": 0.8851761846901579,
+        "0.9": 0.9444106925880923,
+        "0.95": 0.9696233292831106,
+        "0.98": 0.9832928311057109
+      },
+      "stocking": {
+        "0.9": {
+          "stockout_share": 0.05558930741190766,
+          "units_short": 4857.0,
+          "units_short_share": 0.07666445686144521,
+          "fill_rate": 0.9233355431385548,
+          "surplus_units": 51301.0,
+          "surplus_share": 0.8097515547558165,
+          "stock_units": 109798.0,
+          "demand_units": 63354.0
+        },
+        "0.95": {
+          "stockout_share": 0.030376670716889428,
+          "units_short": 3661.0,
+          "units_short_share": 0.057786406541023454,
+          "fill_rate": 0.9422135934589766,
+          "surplus_units": 85843.0,
+          "surplus_share": 1.3549736401805728,
+          "stock_units": 145536.0,
+          "demand_units": 63354.0
+        },
+        "0.98": {
+          "stockout_share": 0.016707168894289186,
+          "units_short": 2364.0,
+          "units_short_share": 0.037314139596552706,
+          "fill_rate": 0.9626858604034473,
+          "surplus_units": 168075.0,
+          "surplus_share": 2.6529500899706413,
+          "stock_units": 229065.0,
+          "demand_units": 63354.0
+        }
+      }
+    },
+    {
+      "origin": 1773,
+      "period": "weekly",
+      "method": "negative_binomial",
+      "scaled_pinball": 0.3112699100639737,
+      "coverage": {
+        "0.5": 0.5595382746051033,
+        "0.8": 0.8092345078979344,
+        "0.9": 0.8873025516403402,
+        "0.95": 0.9240583232077765,
+        "0.98": 0.9529161603888214
+      },
+      "stocking": {
+        "0.9": {
+          "stockout_share": 0.11269744835965978,
+          "units_short": 4923.0,
+          "units_short_share": 0.0777062221801307,
+          "fill_rate": 0.9222937778198693,
+          "surplus_units": 34671.0,
+          "surplus_share": 0.5472582630930959,
+          "stock_units": 93102.0,
+          "demand_units": 63354.0
+        },
+        "0.95": {
+          "stockout_share": 0.07594167679222358,
+          "units_short": 3237.0,
+          "units_short_share": 0.05109385358461976,
+          "fill_rate": 0.9489061464153803,
+          "surplus_units": 47876.0,
+          "surplus_share": 0.7556902484452441,
+          "stock_units": 107993.0,
+          "demand_units": 63354.0
+        },
+        "0.98": {
+          "stockout_share": 0.04708383961117862,
+          "units_short": 2084.0,
+          "units_short_share": 0.0328945291536446,
+          "fill_rate": 0.9671054708463553,
+          "surplus_units": 65788.0,
+          "surplus_share": 1.0384190422072797,
+          "stock_units": 127058.0,
+          "demand_units": 63354.0
+        }
+      }
+    },
+    {
+      "origin": 1801,
+      "period": "daily",
+      "method": "empirical",
+      "scaled_pinball": 0.31421257835950034,
+      "coverage": {
+        "0.5": 0.732207950008679,
+        "0.8": 0.8837875368859573,
+        "0.9": 0.9356014580801945,
+        "0.95": 0.9626800902621073,
+        "0.98": 0.9833796215934734
+      }
+    },
+    {
+      "origin": 1801,
+      "period": "daily",
+      "method": "negative_binomial",
+      "scaled_pinball": 0.31213393531150607,
+      "coverage": {
+        "0.5": 0.6103107099461899,
+        "0.8": 0.8350112827634091,
+        "0.9": 0.9123850026037146,
+        "0.95": 0.9493577503905571,
+        "0.98": 0.9724874153792744
+      }
+    },
+    {
+      "origin": 1801,
+      "period": "weekly",
+      "method": "empirical",
+      "scaled_pinball": 0.36442389984468937,
+      "coverage": {
+        "0.5": 0.5783718104495748,
+        "0.8": 0.821688942891859,
+        "0.9": 0.9015795868772782,
+        "0.95": 0.9428918590522479,
+        "0.98": 0.9756986634264885
+      },
+      "stocking": {
+        "0.9": {
+          "stockout_share": 0.09842041312272175,
+          "units_short": 5284.0,
+          "units_short_share": 0.06858329547666948,
+          "fill_rate": 0.9314167045233305,
+          "surplus_units": 43499.0,
+          "surplus_share": 0.5645921214874424,
+          "stock_units": 115260.0,
+          "demand_units": 77045.0
+        },
+        "0.95": {
+          "stockout_share": 0.05710814094775213,
+          "units_short": 3213.0,
+          "units_short_share": 0.04170290090207022,
+          "fill_rate": 0.9582970990979298,
+          "surplus_units": 70074.0,
+          "surplus_share": 0.9095204101499124,
+          "stock_units": 143906.0,
+          "demand_units": 77045.0
+        },
+        "0.98": {
+          "stockout_share": 0.024301336573511544,
+          "units_short": 1043.0,
+          "units_short_share": 0.01353754299435395,
+          "fill_rate": 0.986462457005646,
+          "surplus_units": 141857.0,
+          "surplus_share": 1.8412226620806023,
+          "stock_units": 217859.0,
+          "demand_units": 77045.0
+        }
+      }
+    },
+    {
+      "origin": 1801,
+      "period": "weekly",
+      "method": "negative_binomial",
+      "scaled_pinball": 0.35693191610534236,
+      "coverage": {
+        "0.5": 0.4975698663426488,
+        "0.8": 0.7776427703523694,
+        "0.9": 0.8684690157958688,
+        "0.95": 0.916767922235723,
+        "0.98": 0.945625759416768
+      },
+      "stocking": {
+        "0.9": {
+          "stockout_share": 0.13153098420413123,
+          "units_short": 4885.0,
+          "units_short_share": 0.06340450386137972,
+          "fill_rate": 0.9365954961386203,
+          "surplus_units": 44309.0,
+          "surplus_share": 0.5751054578493089,
+          "stock_units": 116469.0,
+          "demand_units": 77045.0
+        },
+        "0.95": {
+          "stockout_share": 0.08323207776427703,
+          "units_short": 3355.0,
+          "units_short_share": 0.043545979622298656,
+          "fill_rate": 0.9564540203777013,
+          "surplus_units": 65367.0,
+          "surplus_share": 0.8484262444026218,
+          "stock_units": 139057.0,
+          "demand_units": 77045.0
+        },
+        "0.98": {
+          "stockout_share": 0.05437424058323208,
+          "units_short": 2278.0,
+          "units_short_share": 0.029567136089298462,
+          "fill_rate": 0.9704328639107015,
+          "surplus_units": 93871.0,
+          "surplus_share": 1.2183918489194627,
+          "stock_units": 168638.0,
+          "demand_units": 77045.0
+        }
+      }
+    },
+    {
+      "origin": 1829,
+      "period": "daily",
+      "method": "empirical",
+      "scaled_pinball": 0.3061547845128554,
+      "coverage": {
+        "0.5": 0.7152838048949836,
+        "0.8": 0.8745009546953654,
+        "0.9": 0.9304808193022045,
+        "0.95": 0.9606405137996875,
+        "0.98": 0.9802117687901406
+      }
+    },
+    {
+      "origin": 1829,
+      "period": "daily",
+      "method": "negative_binomial",
+      "scaled_pinball": 0.291863286182091,
+      "coverage": {
+        "0.5": 0.5813226870335011,
+        "0.8": 0.833709425446971,
+        "0.9": 0.9192414511369554,
+        "0.95": 0.954782155875716,
+        "0.98": 0.9749175490366255
+      }
+    },
+    {
+      "origin": 1829,
+      "period": "weekly",
+      "method": "empirical",
+      "scaled_pinball": 0.33030829115282406,
+      "coverage": {
+        "0.5": 0.5568043742405833,
+        "0.8": 0.8037667071688943,
+        "0.9": 0.8939854191980559,
+        "0.95": 0.9362089914945322,
+        "0.98": 0.9726609963547995
+      },
+      "stocking": {
+        "0.9": {
+          "stockout_share": 0.1060145808019441,
+          "units_short": 5394.0,
+          "units_short_share": 0.06498012287676183,
+          "fill_rate": 0.9350198771232382,
+          "surplus_units": 41244.0,
+          "surplus_share": 0.4968558005059631,
+          "stock_units": 118860.0,
+          "demand_units": 83010.0
+        },
+        "0.95": {
+          "stockout_share": 0.0637910085054678,
+          "units_short": 3768.0,
+          "units_short_share": 0.04539212143115287,
+          "fill_rate": 0.9546078785688471,
+          "surplus_units": 66860.0,
+          "surplus_share": 0.8054451270931213,
+          "stock_units": 146102.0,
+          "demand_units": 83010.0
+        },
+        "0.98": {
+          "stockout_share": 0.027339003645200487,
+          "units_short": 2100.0,
+          "units_short_share": 0.02529815684857246,
+          "fill_rate": 0.9747018431514275,
+          "surplus_units": 134164.0,
+          "surplus_share": 1.6162390073485122,
+          "stock_units": 215074.0,
+          "demand_units": 83010.0
+        }
+      }
+    },
+    {
+      "origin": 1829,
+      "period": "weekly",
+      "method": "negative_binomial",
+      "scaled_pinball": 0.3177489807289007,
+      "coverage": {
+        "0.5": 0.46962332928311057,
+        "0.8": 0.7831105710814095,
+        "0.9": 0.8775820170109356,
+        "0.95": 0.9213244228432563,
+        "0.98": 0.9535236938031592
+      },
+      "stocking": {
+        "0.9": {
+          "stockout_share": 0.1224179829890644,
+          "units_short": 4764.0,
+          "units_short_share": 0.057390675822190096,
+          "fill_rate": 0.94260932417781,
+          "surplus_units": 46633.0,
+          "surplus_share": 0.5617756896759426,
+          "stock_units": 124879.0,
+          "demand_units": 83010.0
+        },
+        "0.95": {
+          "stockout_share": 0.07867557715674361,
+          "units_short": 3627.0,
+          "units_short_share": 0.04369353089989158,
+          "fill_rate": 0.9563064691001084,
+          "surplus_units": 69594.0,
+          "surplus_share": 0.8383809179616913,
+          "stock_units": 148977.0,
+          "demand_units": 83010.0
+        },
+        "0.98": {
+          "stockout_share": 0.04647630619684082,
+          "units_short": 2775.0,
+          "units_short_share": 0.03342970726418504,
+          "fill_rate": 0.966570292735815,
+          "surplus_units": 100185.0,
+          "surplus_share": 1.2069027827972534,
+          "stock_units": 180420.0,
+          "demand_units": 83010.0
+        }
+      }
+    },
+    {
+      "origin": 1857,
+      "period": "daily",
+      "method": "empirical",
+      "scaled_pinball": 0.30206530930626446,
+      "coverage": {
+        "0.5": 0.7319909737892727,
+        "0.8": 0.8840045131053637,
+        "0.9": 0.9405919111265405,
+        "0.95": 0.9694063530637043,
+        "0.98": 0.9866342648845686
+      }
+    },
+    {
+      "origin": 1857,
+      "period": "daily",
+      "method": "negative_binomial",
+      "scaled_pinball": 0.29129439692904424,
+      "coverage": {
+        "0.5": 0.577286929352543,
+        "0.8": 0.8470317653185211,
+        "0.9": 0.925273390036452,
+        "0.95": 0.962636695018226,
+        "0.98": 0.982034369033154
+      }
+    },
+    {
+      "origin": 1857,
+      "period": "weekly",
+      "method": "empirical",
+      "scaled_pinball": 0.32213631873699683,
+      "coverage": {
+        "0.5": 0.5786755771567437,
+        "0.8": 0.8265492102065614,
+        "0.9": 0.9149453219927096,
+        "0.95": 0.9586877278250304,
+        "0.98": 0.9793438639125152
+      },
+      "stocking": {
+        "0.9": {
+          "stockout_share": 0.0850546780072904,
+          "units_short": 4106.0,
+          "units_short_share": 0.048638915871022766,
+          "fill_rate": 0.9513610841289772,
+          "surplus_units": 48247.0,
+          "surplus_share": 0.5715250302068279,
+          "stock_units": 128559.0,
+          "demand_units": 84418.0
+        },
+        "0.95": {
+          "stockout_share": 0.041312272174969626,
+          "units_short": 2748.0,
+          "units_short_share": 0.032552299272666965,
+          "fill_rate": 0.967447700727333,
+          "surplus_units": 79292.0,
+          "surplus_share": 0.9392783529579,
+          "stock_units": 160962.0,
+          "demand_units": 84418.0
+        },
+        "0.98": {
+          "stockout_share": 0.020656136087484813,
+          "units_short": 1597.0,
+          "units_short_share": 0.018917766353147434,
+          "fill_rate": 0.9810822336468525,
+          "surplus_units": 157763.0,
+          "surplus_share": 1.8688312919045702,
+          "stock_units": 240584.0,
+          "demand_units": 84418.0
+        }
+      }
+    },
+    {
+      "origin": 1857,
+      "period": "weekly",
+      "method": "negative_binomial",
+      "scaled_pinball": 0.311965251217461,
+      "coverage": {
+        "0.5": 0.47539489671931956,
+        "0.8": 0.804374240583232,
+        "0.9": 0.8961117861482382,
+        "0.95": 0.945625759416768,
+        "0.98": 0.9665856622114216
+      },
+      "stocking": {
+        "0.9": {
+          "stockout_share": 0.10388821385176185,
+          "units_short": 3061.0,
+          "units_short_share": 0.03626003932810538,
+          "fill_rate": 0.9637399606718946,
+          "surplus_units": 56602.0,
+          "surplus_share": 0.670496813475799,
+          "stock_units": 137959.0,
+          "demand_units": 84418.0
+        },
+        "0.95": {
+          "stockout_share": 0.05437424058323208,
+          "units_short": 2082.0,
+          "units_short_share": 0.024662986566845933,
+          "fill_rate": 0.975337013433154,
+          "surplus_units": 82181.0,
+          "surplus_share": 0.9735009121277453,
+          "stock_units": 164517.0,
+          "demand_units": 84418.0
+        },
+        "0.98": {
+          "stockout_share": 0.03341433778857837,
+          "units_short": 1525.0,
+          "units_short_share": 0.01806486768224786,
+          "fill_rate": 0.9819351323177521,
+          "surplus_units": 116452.0,
+          "surplus_share": 1.3794688336610677,
+          "stock_units": 199345.0,
+          "demand_units": 84418.0
+        }
+      }
+    },
+    {
+      "origin": 1885,
+      "period": "daily",
+      "method": "empirical",
+      "scaled_pinball": 0.2911959626818723,
+      "coverage": {
+        "0.5": 0.7385002603714633,
+        "0.8": 0.8965457385870509,
+        "0.9": 0.9514407220968581,
+        "0.95": 0.9760892206214199,
+        "0.98": 0.9916681131747961
+      }
+    },
+    {
+      "origin": 1885,
+      "period": "daily",
+      "method": "negative_binomial",
+      "scaled_pinball": 0.27832920201198597,
+      "coverage": {
+        "0.5": 0.5892640166637737,
+        "0.8": 0.8503298038534977,
+        "0.9": 0.9313921194237111,
+        "0.95": 0.9642857142857143,
+        "0.98": 0.982685297691373
+      }
+    },
+    {
+      "origin": 1885,
+      "period": "weekly",
+      "method": "empirical",
+      "scaled_pinball": 0.29652680433962975,
+      "coverage": {
+        "0.5": 0.5902187120291617,
+        "0.8": 0.850546780072904,
+        "0.9": 0.9277035236938032,
+        "0.95": 0.9690157958687727,
+        "0.98": 0.9921020656136087
+      },
+      "stocking": {
+        "0.9": {
+          "stockout_share": 0.07229647630619684,
+          "units_short": 2013.0,
+          "units_short_share": 0.024753144866765858,
+          "fill_rate": 0.9752468551332342,
+          "surplus_units": 54348.0,
+          "surplus_share": 0.6682980214699409,
+          "stock_units": 133658.0,
+          "demand_units": 81323.0
+        },
+        "0.95": {
+          "stockout_share": 0.030984204131227218,
+          "units_short": 1034.0,
+          "units_short_share": 0.012714730150142026,
+          "fill_rate": 0.987285269849858,
+          "surplus_units": 89427.0,
+          "surplus_share": 1.0996520049678442,
+          "stock_units": 169716.0,
+          "demand_units": 81323.0
+        },
+        "0.98": {
+          "stockout_share": 0.007897934386391251,
+          "units_short": 355.0,
+          "units_short_share": 0.00436530870725379,
+          "fill_rate": 0.9956346912927462,
+          "surplus_units": 187848.0,
+          "surplus_share": 2.3099000282822817,
+          "stock_units": 268816.0,
+          "demand_units": 81323.0
+        }
+      }
+    },
+    {
+      "origin": 1885,
+      "period": "weekly",
+      "method": "negative_binomial",
+      "scaled_pinball": 0.2964755218604056,
+      "coverage": {
+        "0.5": 0.5003037667071689,
+        "0.8": 0.818955042527339,
+        "0.9": 0.9085662211421628,
+        "0.95": 0.9434993924665857,
+        "0.98": 0.9662818955042527
+      },
+      "stocking": {
+        "0.9": {
+          "stockout_share": 0.09143377885783718,
+          "units_short": 2095.0,
+          "units_short_share": 0.025761469694920255,
+          "fill_rate": 0.9742385303050798,
+          "surplus_units": 54759.0,
+          "surplus_share": 0.6733519422549586,
+          "stock_units": 133987.0,
+          "demand_units": 81323.0
+        },
+        "0.95": {
+          "stockout_share": 0.056500607533414335,
+          "units_short": 1234.0,
+          "units_short_share": 0.015174058999299092,
+          "fill_rate": 0.9848259410007009,
+          "surplus_units": 77306.0,
+          "surplus_share": 0.9506043800646804,
+          "stock_units": 157395.0,
+          "demand_units": 81323.0
+        },
+        "0.98": {
+          "stockout_share": 0.03371810449574727,
+          "units_short": 726.0,
+          "units_short_share": 0.008927363722440147,
+          "fill_rate": 0.9910726362775598,
+          "surplus_units": 106972.0,
+          "surplus_share": 1.315396628260148,
+          "stock_units": 187569.0,
+          "demand_units": 81323.0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "daily_empirical": {
+      "scaled_pinball": 0.30977337372492153,
+      "coverage": {
+        "0.5": 0.7351501475438292,
+        "0.8": 0.8911820864433257,
+        "0.9": 0.9433605276861655,
+        "0.95": 0.9692935254296129,
+        "0.98": 0.9861916333969797
+      }
+    },
+    "daily_negative_binomial": {
+      "scaled_pinball": 0.2896888544895931,
+      "coverage": {
+        "0.5": 0.603723311925013,
+        "0.8": 0.8452612393681653,
+        "0.9": 0.9229300468668633,
+        "0.95": 0.9579239715327199,
+        "0.98": 0.9779986113521957
+      }
+    },
+    "weekly_empirical": {
+      "scaled_pinball": 0.33741608637458836,
+      "coverage": {
+        "0.5": 0.5882138517618469,
+        "0.8": 0.8375455650060752,
+        "0.9": 0.9165249088699877,
+        "0.95": 0.9552855407047387,
+        "0.98": 0.9806196840826246
+      }
+    },
+    "weekly_negative_binomial": {
+      "scaled_pinball": 0.3188783159952167,
+      "coverage": {
+        "0.5": 0.5004860267314701,
+        "0.8": 0.7986634264884569,
+        "0.9": 0.8876063183475091,
+        "0.95": 0.930255164034022,
+        "0.98": 0.9569866342648845
+      }
+    }
+  },
+  "chosen_method": "negative_binomial",
+  "calibrated": true,
+  "acceptable": {
+    "daily_empirical": false,
+    "daily_negative_binomial": false,
+    "weekly_empirical": false,
+    "weekly_negative_binomial": true
+  }
+}

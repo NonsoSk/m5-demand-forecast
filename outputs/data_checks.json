@@ -1,0 +1,47 @@
+{
+  "scope": {
+    "store_units_train": {
+      "CA_3": 11188180,
+      "CA_1": 7698216,
+      "TX_2": 7214384,
+      "WI_2": 6544012,
+      "WI_3": 6427782,
+      "TX_3": 6089330,
+      "CA_2": 5685475,
+      "TX_1": 5595292,
+      "WI_1": 5149062,
+      "CA_4": 4103676
+    },
+    "dept_units_train": {
+      "FOODS_3": 32372076,
+      "HOUSEHOLD_1": 11500526,
+      "FOODS_2": 7629822,
+      "HOBBIES_1": 5596460,
+      "FOODS_1": 5088041,
+      "HOUSEHOLD_2": 2980144,
+      "HOBBIES_2": 528340
+    }
+  },
+  "checks": {
+    "n_items": 823,
+    "n_days": 1913,
+    "first_date": "2011-01-29",
+    "last_date": "2016-04-24",
+    "n_items_full_price_history": 342,
+    "n_items_late_start": 481,
+    "latest_first_day": 1842,
+    "n_sales_before_first_price": 0,
+    "n_price_gaps": 0,
+    "n_items_long_zero_run": 543,
+    "n_long_zero_runs": 1492,
+    "longest_zero_run": 1255,
+    "median_zero_share": 0.34553058024046,
+    "share_zero_days": 0.3597962202555536,
+    "demand_classes": {
+      "intermittent": 326,
+      "lumpy": 240,
+      "smooth": 162,
+      "erratic": 95
+    }
+  }
+}

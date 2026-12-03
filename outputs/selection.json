@@ -1,0 +1,36 @@
+{
+  "chosen": "lightgbm",
+  "reason": "lowest mean WRMSSE",
+  "mean_wrmsse": {
+    "auto_ets": 0.8288458460731329,
+    "croston_sba": 0.853962606575976,
+    "lightgbm": 0.7894193258377511,
+    "moving_average": 0.8636842544587886,
+    "seasonal_naive": 1.046342653017857,
+    "tsb": 0.8465016940643932
+  },
+  "mean_wrmsse_untuned_folds": {
+    "auto_ets": 0.837891501276205,
+    "croston_sba": 0.8511290950274052,
+    "lightgbm": 0.7921274257981272,
+    "moving_average": 0.8579374833550366,
+    "seasonal_naive": 1.0275220365619924,
+    "tsb": 0.8505656562349758
+  },
+  "folds_beating_naive": {
+    "auto_ets": 5,
+    "croston_sba": 5,
+    "lightgbm": 5,
+    "moving_average": 5,
+    "seasonal_naive": 0,
+    "tsb": 5
+  },
+  "ranking": [
+    "lightgbm",
+    "auto_ets",
+    "tsb",
+    "croston_sba",
+    "moving_average",
+    "seasonal_naive"
+  ]
+}
